@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Contact Us | BQ Creative Lab - Start Your Project</title>
+    <meta name="description" content="Ready to transform your brand? Contact BQ Creative Lab today for expert web development, design, and digital strategy.">
+    <meta name="keywords" content="Bano Qabil, Contact Creative Lab, Karachi Tech Studio, Hire Developers Pakistan">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B00',
+                        dark: '#121212',
+                        light: '#F8F9FA',
+                        charcoal: '#1E293B',
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                }
+            }
+        }
+    </script>
+   <style>
+    nav a.active { color: #FF6B00; border-bottom: 2px solid #FF6B00; }
+    /* Sirf special hover underline animation ke liye ye chota sa CSS block rakhein */
+    .footer-link-hover {
+        position: relative;
+        padding-bottom: 0.125rem; /* pb-0.5 */
+        transition: color 0.3s; /* transition-colors duration-300 */
+    }
+    .footer-link-hover::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: #FF6B00; /* bg-primary */
+        transition: all 0.3s; /* transition-all duration-300 */
+    }
+    .footer-link-hover:hover::after {
+        width: 100%; /* w-full */
+    }
+</style>
+<!-- ...existing code... -->
+</head>
+<body class="bg-[#EEF2F6] font-sans antialiased">
+
+   <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-black/5 px-[5%] py-5 flex justify-between items-center">
+    <a href="index.html" class="brand flex items-center gap-2 text-[1.5rem] font-800 text-dark no-underline font-bold">
+        <span class="text-primary">✦</span> BQ Creative Lab
+    </a>
+    
+    <nav class="hidden md:flex items-center">
+        <a href="index.html" class="text-dark font-600 text-[0.9rem] mx-[15px] no-underline font-bold hover:text-primary transition-colors duration-300">Home</a>
+        <a href="About.html" class="text-dark font-600 text-[0.9rem] mx-[15px] no-underline font-bold hover:text-primary transition-colors duration-300">About</a>
+        <a href="index.html#course-grid" class="text-dark font-600 text-[0.9rem] mx-[15px] no-underline font-bold hover:text-primary transition-colors duration-300">Courses</a>
+         <a href="About.html#team" class="text-dark font-600 text-[0.9rem] mx-[15px] no-underline font-bold hover:text-primary transition-colors duration-300">Team</a>
+        <a href="contactus.html" class="active text-primary font-600 text-[0.9rem] mx-[15px] no-underline font-bold border-b-2 border-primary pb-[5px]">Contact</a>
+    </nav>
+
+   <div class="hidden lg:flex items-center space-x-4">
+    <a href="#" class="text-gray-400 text-[0.8rem] ml-[10px] hover:text-primary transition-colors **underline**">LinkedIn</a>
+    <a href="#" class="text-gray-400 text-[0.8rem] ml-[10px] hover:text-primary transition-colors **underline**">Instagram</a>
+</div>
+</header>
+
+    <main class="min-h-screen py-16 px-4">
+        <div class="max-w-6xl mx-auto bg-white rounded-[2rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row min-h-[700px]">
+            
+            <div class="lg:w-7/12 p-8 md:p-16">
+               <h1 class="text-5xl font-900 tracking-tighter mb-4">
+    Ready To <span class="text-primary">Build</span>
+</h1>
+                <p class="text-gray-500 mb-10 text-lg leading-relaxed max-w-md">
+                    Your vision deserves execution. Let's talk about your next big digital move.
+                </p>
+
+                <form action="#" class="space-y-4">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="First Name*" required 
+                            class="w-full bg-light border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-primary outline-none transition-all">
+                        <input type="text" placeholder="Last Name*" required 
+                            class="w-full bg-light border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-primary outline-none transition-all">
+                    </div>
+                    
+                    <input type="email" placeholder="Email Address*" required 
+                        class="w-full bg-light border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-primary outline-none transition-all">
+                    
+                    <input type="text" placeholder="Phone Number*" required 
+                        class="w-full bg-light border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-primary outline-none transition-all">
+
+                    <select class="w-full bg-light border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-primary outline-none transition-all text-gray-400">
+                        <option value="">How did you find us?</option>
+                        <option value="social">Social Media</option>
+                        <option value="referral">Word of Mouth</option>
+                        <option value="bano-qabil">Bano Qabil Program</option>
+                    </select>
+
+                    <textarea placeholder="Tell us about your project..." rows="4" 
+                        class="w-full bg-light border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-primary outline-none transition-all"></textarea>
+
+                    <button class="w-full bg-primary text-white font-800 py-4 rounded-xl uppercase tracking-widest hover:bg-dark hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                        Send Message
+                    </button>
+                </form>
+
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 pt-8 border-t border-gray-100">
+                    <div class="flex items-center gap-3">
+                        <div class="text-primary text-xl"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase">Phone</p>
+                            <p class="text-sm font-bold">+92 300 1234567</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="text-primary text-xl"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase">Office</p>
+                            <p class="text-sm font-bold">Karachi, PK</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="text-primary text-xl"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <p class="text-[10px] font-bold text-gray-400 uppercase">Email</p>
+                            <p class="text-sm font-bold">hello@bq.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           <div class="lg:w-5/12 bg-charcoal relative min-h-[400px] lg:min-h-full">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3619.31399252169!2d67.049444!3d24.887222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDUzJzE0LjAiTiA2N8KwMDInNTguMCJF!5e0!3m2!1sen!2spk!4v1700000000000" 
+        class="absolute inset-0 w-full h-full border-0 grayscale opacity-80 contrast-125"
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    
+    <div class="absolute bottom-0 right-0 w-24 h-24 bg-charcoal hidden lg:block z-10"></div>
+</div>
+        </div>
+    </main>
+
+<footer class="bg-dark text-white py-20 px-[5%] mt-[50px]">
+  <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-[2fr,1fr,1fr] gap-12">
+    
+    <div class="footer-brand">
+      <h1 class="text-3xl font-bold mb-5">BQ <span class="text-primary">Creative</span> Lab</h1>
+      <p class="text-text-muted text-[0.95rem] leading-relaxed max-w-[400px]">
+        Empowering the youth of Pakistan with world-class digital skills. We bridge the gap between passion and professional excellence through hands-on creative training.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h4 class="text-lg font-bold uppercase tracking-wider mb-6">Explore</h4>
+      <ul class="space-y-3">
+        <li><a href="index.html" class="footer-link-hover text-text-muted hover:text-white">Home</a></li>
+        <li><a href="About.html" class="footer-link-hover text-text-muted hover:text-white">Our Story</a></li>
+        <li><a href="#services" class="footer-link-hover text-text-muted hover:text-white">Services</a></li>
+        <li><a href="contactus.html" class="footer-link-hover text-text-muted hover:text-white">Start a Project</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4 class="text-lg font-bold uppercase tracking-wider mb-6">Connect</h4>
+      <ul class="space-y-3">
+        <li><a href="#" class="footer-link-hover text-text-muted hover:text-white">Instagram</a></li>
+        <li><a href="#" class="footer-link-hover text-text-muted hover:text-white">LinkedIn</a></li>
+        <li><a href="#" class="footer-link-hover text-text-muted hover:text-white">Facebook</a></li>
+        <li><a href="#" class="footer-link-hover text-text-muted hover:text-white">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mt-20 pt-10 border-t border-white/5 text-center relative overflow-hidden">
+    <div class="text-[clamp(3rem,15vw,10rem)] font-black text-white/[0.03] leading-[0.8] select-none pointer-events-none">
+      BANO QABIL
+    </div>
+    <p class="text-text-muted text-[0.85rem] mt-5">
+      &copy; 2024 BQ Creative Lab. All rights reserved. 
+      <br>Designed for Excellence.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
